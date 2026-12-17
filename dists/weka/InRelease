@@ -9,32 +9,33 @@ Version: 1.0
 Architectures: all
 Components: weka
 Description: Packages containing CLI and related functionality for WEKA clusters.
-Date: Wed, 21 Oct 2026 23:45:27 +0000
+Date: Thu, 17 Dec 2026 13:39:29 +0000
+Acquire-By-Hash: yes
 MD5Sum:
- daa057f5189feaecb946c169051d756a 556 weka/binary-all/Packages.bz2
- a248bfe00675c8e2f710cd828484d648 479 weka/binary-all/Packages.gz
- 1b6cf4cf4dcea1ad3d6149784564224b 938 weka/binary-all/Packages
+ 8bb3b0cc3defd11c8d947f03ad00e8b9 788 weka/binary-all/Packages.bz2
+ b112fbc6cbfccd12f238eb17bd646acf 691 weka/binary-all/Packages.gz
+ 451b4269595787377bfa2827860cce7b 1836 weka/binary-all/Packages
 SHA1:
- e8c538f62929138e14aa624c44b038a2d51b63b2 556 weka/binary-all/Packages.bz2
- ad5a6eaa0548444369a9da1c21063bf764684b84 479 weka/binary-all/Packages.gz
- b31b7239b05dc100c6da0c84050878b00e5a562a 938 weka/binary-all/Packages
+ 7893a1ca0b890984d312440f45d5af41b411c5bf 788 weka/binary-all/Packages.bz2
+ 3a27da5ea3c97a4a7c9eb6bff0baf6eeaaa4636d 691 weka/binary-all/Packages.gz
+ fd627db1fd1aaf1f2bd405b04f2e35b77a5a5767 1836 weka/binary-all/Packages
 SHA256:
- d8f9a4f185a893dcc61f2d251c32b71d7b92a32195bec40cee54717f4a5cf216 556 weka/binary-all/Packages.bz2
- 1885458c35b496adfcf0ce602aa375748401804ccb7b88637435fbd7908164cc 479 weka/binary-all/Packages.gz
- 7e16e1aea89ba7cf402b3dd38988ab15937de3ad84a61b874b8d2a478a317bd8 938 weka/binary-all/Packages
+ 1da3f61eb5b2673b005a2b0ab3f849e185ed37a5cba6f9252150f05a71693bd8 788 weka/binary-all/Packages.bz2
+ f3bf548320899418a2006a1368628f648347ed772666374b4772e0cf628b334f 691 weka/binary-all/Packages.gz
+ 1bd32b8f6455e84d677328d5d6c66d97a90b20b2e33ec368d5150572338ea5f6 1836 weka/binary-all/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEXlXM5aza7OvA9kWmqceN3rVRPrUFAmrZTpgACgkQqceN3rVR
-PrUUHw/9EM3LJOFMtfrkG8wssNtwjQz3Q8a4cp6lTYmwd31lihfSZWN4DjgZ439K
-8XLPXHSFbxELNvgUmI3iOj8H7Mi5bAdFVL7M0az2qI0oaQfwLpnlhykco+QpfMC+
-rXcIZcnCEtWbjkG9LrE5Yf2hcQvWxU0HAqVQ4XVn+Cc+H2FUFeOdBZH3DlPl4XdQ
-njm0NdI9Kw9U36aHkkrU97K8jVvfmWyU0W0CtWFN4g4B1FR6EfHMiasK5NsneBGQ
-/91UNq7tpXoLu1Hh3EFkGpBgdFyd8eKIRgopkDxrT0N8HwIAG2zIfGXi83lYunwD
-spxe4SllKO2OLk7epTT4+OHNciST32Gq/XEjQCCS1tHrAsh2ltE5A1zbPAxsvVFs
-FckgfTui/F8s7Ii0wZhQdhicBmI4IcZDeuaYY50XbS6Ng5MXM5O+wJfItuN8c9lm
-jzRzp4yvmFbx9LagbjZQAs6ARKqt/QyPHHk5x352Ciq7W1FZO05AQgGgNn2MyEL1
-jfKLqDENVDXDZB0cR6LOJdrZDRZ1cBrKiSdr+dqtga2WenqjcWEuoZsq+FP0vYZZ
-hv6rAEBCeShO3uNQ6XLKWxG46ohZ3ojwb62TW94VTBuNieIuNVIMoPRvjtzrDBgp
-A/5eMG1uR4lYXRxVGp4Sr4Ii2lLiPcaDN35WiDH4ZSvmcTwajSc=
-=gzjG
+iQIzBAEBCgAdFiEEXlXM5aza7OvA9kWmqceN3rVRPrUFAmsj5hMACgkQqceN3rVR
+PrVmug//eaAYO1WjXa4CDkIdpVvacQ5QKrehsw3DYDWcpVom+ALLVPph3AnLxbPc
++iyCpheD+34+N4Z0tay2FW5YwcHq4hp7uS0LXgDtsHOvR+10nJnCLIOxntzD94Rh
+OnkQeWt6IQTLCGvbzfmtCiM/ewnpqpZoEzHQ5fFLjEXjzSNHdKhu0J/csOmaq+iT
+FYYQ7KDYDsVQfv3MAUBc7wlD7U4tmbUhkp0r7xm6E1OyAbdyYx3uF9rbgklrYz7X
+wRSIQ62/O+WgSk68IrgxWigkaQtAQoJPYWVdz1MxkmWg2sFJAu7qcjmdFkMR/Wpf
+vTsC/2CHUkTG1wTiV+vCyLtsi5UHB/t+j5JyDfuGEzu8tcE3xlxfThvlvLquN3hw
+nqUOuEWA0+2U7yZql35KtyqT7CaR8sMYorjGfcajRTY2Ziie1Wx0kLCQLDP+ojLk
+8p4oQuxjwXIxSQQ54TZncIjUvL/3zei80U81qJAQvdPscSAGMfNOvOydXOMAzbWy
+uq5TY0shI+1fgXevno/oDwH81gF4LS0GRiIlkAbwxZew+WORrY8At6Z6ciO2PtPo
+3uegXlBsw5AVl3m+zhQHMwun6YngedJF2O64kUh2JciY1NScVcaXqG4Pvc3SMrG0
+cCL+zhovdTpiwPRS3IhI+qEAcHMEsv/Sf5CPGWa6ybmmZb6SGns=
+=YOSM
 -----END PGP SIGNATURE-----

@@ -3,7 +3,7 @@ Version: 1.1.0
 Architecture: arm64
 Maintainer: WEKA <info@weka.io>
 Installed-Size: 47265
-Filename: pool/weka/wekactl_1.1.0_arm64.deb
+Filename: wekactl_1.1.0_arm64.deb
 Size: 16252146
 MD5sum: c8ac910244d34f342d557a3dd496a87d
 SHA1: 572c1b396fcae0aa90b82cf9ea290baf03889560
@@ -17,11 +17,39 @@ Version: 1.1.0
 Architecture: amd64
 Maintainer: WEKA <info@weka.io>
 Installed-Size: 51089
-Filename: pool/weka/wekactl_1.1.0_amd64.deb
+Filename: wekactl_1.1.0_amd64.deb
 Size: 17801582
 MD5sum: b9275cbab4be270921f4dfc494546ebd
 SHA1: 2a58f059804ea94e024c3207907c088588a7ec48
 SHA256: 5006b9b7bf0e2123ee27c4f7e56f19e767e90f430a605e2ad73693d0b3c2e118
+Priority: optional
+Homepage: https://weka.io/
+Description: Command line tools for administering and supporting WEKA clusters and filesystems.
+
+Package: wekactl
+Version: 1.2.2
+Architecture: arm64
+Maintainer: WEKA <info@weka.io>
+Installed-Size: 50468
+Filename: wekactl_1.2.2_arm64.deb
+Size: 17275888
+MD5sum: 80354cef788b216a7547f39476ec424d
+SHA1: 19aa74a07ea13c8933629928238881b8c825d0a9
+SHA256: 82fd52618c781156ed01b613e2c5193288576cb202a31048b48985686a31d151
+Priority: optional
+Homepage: https://weka.io/
+Description: Command line tools for administering and supporting WEKA clusters and filesystems.
+
+Package: wekactl
+Version: 1.2.2
+Architecture: amd64
+Maintainer: WEKA <info@weka.io>
+Installed-Size: 54604
+Filename: wekactl_1.2.2_amd64.deb
+Size: 18895276
+MD5sum: 02051e2c3a21a20f5e7568a91a591dec
+SHA1: aad2b879b9aee0c24a1785b909a61af22be50791
+SHA256: 1fe00f68cf74e0739a4804f1329329d619e85127eeab56490f7cb484e28e42a5
 Priority: optional
 Homepage: https://weka.io/
 Description: Command line tools for administering and supporting WEKA clusters and filesystems.
